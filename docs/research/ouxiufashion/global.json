@@ -1,0 +1,53 @@
+{
+  "title": "",
+  "lang": "en-US",
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyFont": "Poppins, sans-serif",
+  "fonts": [
+    "<link rel=\"dns-prefetch\" href=\"//fonts.googleapis.com\">",
+    "<style id=\"wp-img-auto-sizes-contain-inline-css\"> img:is([sizes=auto i],[sizes^=\"auto,\" i]){contain-intrinsic-size:3000px 1500px}\n/*# sourceURL=wp-img-auto-sizes-contain-inline-css */ </style>",
+    "<style id=\"astra-theme-css-inline-css\"> :root{--ast-post-nav-space:0;--ast-container-default-xlg-padding:2.5em;--ast-container-default-lg-padding:2.5em;--ast-container-default-slg-padding:2em;--ast-container-default-md-padding:2.5em;--ast-container-default-sm-padding:2.5em;--ast-container-default-xs-padding:2.4em;--ast-container-default-xxs-padding:1.8em;--ast-code-block-background:#ECEFF3;--ast-comment-inputs-background:#F9FAFB;--ast-normal-container-width:1200px;--ast-narrow-container-width:75",
+    "<link rel=\"stylesheet\" id=\"astra-google-fonts-css\" href=\"https://fonts.googleapis.com/css?family=Poppins:400%2C%2C500|Cormorant+SC:600%2C400&amp;display=fallback&amp;ver=4.11.9\" media=\"all\">",
+    "<style id=\"global-styles-inline-css\"> :root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #",
+    "<style id=\"woocommerce-general-inline-css\"> .woocommerce .woocommerce-result-count, .woocommerce-page .woocommerce-result-count {\n float: left;\n }\n .woocommerce .woocommerce-ordering {\n float: right;\n margin-bottom: 2.5em;\n }\n #customer_details h3:not(.elementor-widget-woocommerce-checkout-page h3){padding:20px 0 14px;margin:0 0 20px;border-bottom:1px solid var(--ast-border-color);}form #order_review_heading:not(.elementor-widget-woocommerce-checkout-page #order_review_heading){border-width:2px ",
+    "<style id=\"woocommerce-inline-inline-css\"> .woocommerce form .form-row .required { visibility: visible; }\n/*# sourceURL=woocommerce-inline-inline-css */ </style>",
+    "<style id=\"wp-custom-css\"> .single_add_to_cart_button {\n display: none !important;\n}\nform.cart .quantity {\n display: none !important;\n}\n/* Hide the floating Add to Cart icon on product cards */\n.ast-on-card-button {\n display: none !important;\n}\n/* Zoom product image on hover */\n.woocommerce ul.products li.product img {\n transition: transform 0.3s ease;\n}\n.woocommerce ul.products li.product:hover img {\n transform: scale(1.05); /* Adjust scale value to control zoom level */\n}  /* Full-width, style"
+  ],
+  "colors": [
+    "rgb(0, 0, 0)",
+    "rgb(51, 65, 85)",
+    "rgb(255, 255, 255)",
+    "rgb(4, 107, 210)",
+    "rgb(234, 218, 216)",
+    "rgb(73, 17, 17)",
+    "rgb(245, 222, 218)",
+    "rgb(30, 41, 59)",
+    "rgb(112, 58, 58)",
+    "rgb(255, 254, 254)",
+    "rgb(114, 56, 56)",
+    "rgba(0, 0, 0, 0.5)",
+    "rgb(204, 204, 204)"
+  ],
+  "fontFamilies": [
+    "\"Times New Roman\"",
+    "Poppins, sans-serif",
+    "\"Cormorant SC\", sans-serif"
+  ],
+  "favicons": [
+    {
+      "rel": "icon",
+      "href": "https://ouxiufashion.com/wp-content/uploads/2025/07/cropped-2022040209440165250d-100x100.jpg"
+    },
+    {
+      "rel": "icon",
+      "href": "https://ouxiufashion.com/wp-content/uploads/2025/07/cropped-2022040209440165250d.jpg"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "https://ouxiufashion.com/wp-content/uploads/2025/07/cropped-2022040209440165250d.jpg"
+    }
+  ],
+  "htmlClasses": "",
+  "bodyClasses": "home wp-singular page-template-default page page-id-2462 wp-custom-logo wp-theme-astra theme-astra woocommerce-js ast-page-builder-template ast-no-sidebar astra-4.11.9 ast-single-post ast-inherit-site-logo-transparent ast-hfb-header elementor-default elementor-kit-333 elementor-page elementor-page-2462 e--ua-blink e--ua-webkit ast-desktop",
+  "url": "https://ouxiufashion.com/"
+}

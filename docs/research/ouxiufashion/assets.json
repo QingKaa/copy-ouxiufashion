@@ -1,0 +1,32 @@
+[
+  {
+    "url": "https://fonts.gstatic.com/s/poppins/v24/pxiEyp8kv8JHgFVrJJfecg.woff2",
+    "ct": "font/woff2",
+    "status": 200
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/cormorantsc/v19/0ybmGD4kxqXBmOVLG30OGwsmdBQk-hfz.woff2",
+    "ct": "font/woff2",
+    "status": 200
+  },
+  {
+    "url": "https://ouxiufashion.com/wp-content/uploads/elementor/google-fonts/fonts/cormorantsc-2102ca23.woff2",
+    "ct": "font/woff2",
+    "status": 200
+  },
+  {
+    "url": "https://ouxiufashion.com/wp-content/uploads/elementor/google-fonts/fonts/cormorantsc-eedae185.woff2",
+    "ct": "font/woff2",
+    "status": 200
+  },
+  {
+    "url": "https://ouxiufashion.com/wp-content/uploads/2026/06/13405239_5222885-01-1536x441.png",
+    "ct": "image/png",
+    "status": 200
+  },
+  {
+    "url": "https://ouxiufashion.com/wp-content/uploads/2026/06/4240003_90634-f-01-1024x1024.png",
+    "ct": "image/png",
+    "status": 200
+  }
+]
